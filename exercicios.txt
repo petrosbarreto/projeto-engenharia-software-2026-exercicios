@@ -1,0 +1,20 @@
+exercicio 1
+
+A) operação
+B) projeto 
+C) operação
+D) projeto
+E) operação
+F) projeto
+
+exercicio 2
+
+a disponibilidade da malha viaria afeta a arquitetura do sistema e a viabillidade do objetivo pricipal
+se o sistema de api for inadequado o sistema não conseguira calcular as rotas de forma adequada, não conseguirar avaliar a eligibidade de estudantes ou determinar as distancias percorridas.
+
+comparando com as premissas de "servidor disponivel 4h/semana e endereço em forma digital" nenhuma dessas promissas afetaria o modolo principal do sistema.
+
+exercicio 3
+
+
+co
