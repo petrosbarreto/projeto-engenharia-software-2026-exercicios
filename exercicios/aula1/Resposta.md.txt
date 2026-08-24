@@ -1,0 +1,193 @@
+1
+
+A)Classificação: operação
+
+Criterio decisivo: temporariedade
+
+justificativa: o site tem que ficar em atividade inderteminadamente.
+
+B)Classificação: projeto
+
+criterio decisivo: unicidade
+
+justificativa: esforço ate o fim da migração. independente do modo que foi feito o resultado sera unico.
+
+C)Classificação: operario
+
+Criterio decisivo: temporariedade
+
+justificativa: os chamados chegam sempre de forma permanente.
+
+D)Classificação: projeto
+
+Criterio decisivo: temporario e unicidade
+
+justificativa: tera prazo de entrega quando o sistema estiver em produção. O resultado do sistema implementado é unico
+
+E)Classificação: operação
+
+Criterio decisivo: temporariedade
+
+justificativa: processo feito todo mes. sem data de finalização.
+
+F)Classificação: projeto
+
+Criterio decisivo: temporariedade/unicidade
+
+justificativa: esforço temporario, termina quando o sistema novo estiver operando. O novo sistema e o resultado unico.
+
+G) Classificação: projeto/operario
+
+criterio decisivo: sem temporariedade/temporariedade
+
+Justificativa: O escopo e bem delimitado. O resultadoso quando todas as fichas forem digitalizadas.
+
+H) Classificação: operação/projeto
+
+criterio decisivo: temporariedade/sem temporariedade
+
+justificativa: atividade recorente a cada trimestre, sem fim definido.
+
+A2
+
+G) Tem que saber se as fichas tem quer ser digitalizados uma unica vez ou se as fichas representam apenas um unico volume atual que sempre entrara novas fichas de alunos permanentemente.
+
+A Classificação mudara se: 
+
+O acervo de fichas for finito e o trabalho termina quando as 3,200 fichas dorwm digitalizadas = projeto
+
+Se a digitalização for uma atividade comtinua sem prazo de termino = operação
+
+H) Tem que saber se a conderencia trimestra e permanente da organização ou se esta limitada a um periodo determinado.
+
+A Classificação mudara se:
+
+se a atividade não tiver data de termino = operação/sem temporariedade
+
+se a atividade tiver um prazo final = projeto/ temporariedade
+
+apos revisão as Classificaçõe de ambas podem ser classificadas tanto como projeto ou operação, o resultado final seria a G
+
+B1
+
+Causa 1: requisitos mal definidos
+
+como ela se manisfestaria no rota escolar:
+
+descrição generica("otimizar as rotas escolares"),sem detalhes critico.
+Exigencias nao previstas,gerando mais trabalho nas planilhas de rotas.
+
+contra-medida:
+elaborar formalmente um documento de requisitos com uma lista de requisitos funcionais e não-funcionais,criterio de aceitação e matriz de reastreabilidade.
+
+como saber se a contra-medida esta funcionando:
+
+100% dos requisitos prioritarios possuem aceitação verificada
+
+
+Causa 2: falta de envolvimento dos usuarios finais 
+
+como ela se manisfestaria no rota escolar:
+
+As rotas são feitas apenas pela equipe tecnica da prefeitura. Motoristas,Monitoras e diretores só são consultadosna fase final e rejeitam o resultado.
+
+contra-medida:
+
+Criar um Grupo de Trabalho de Usuario(GTU).
+
+como saber se a contra-medida esta funcionando:
+
+percentual de entregas que são recebidas pelo GTU sem retrabalho
+
+
+Causa 3: Mudança de escopo sem controle
+
+como ela se manisfestaria no rota escolar:
+
+prazo seria estourado e o orçamento e consumido em fucionalidade não planejada
+
+contra-medida:
+
+intituicionar um processo de controle de mudanças
+
+como saber se a contra-medida esta funcionando:
+
+100% das solicitações de mudanças passam pelo fluxo formal.
+
+Causa 4: comunicação inadequada
+
+como ela se manisfestaria no rota escolar:
+
+a equipe tecnica atualiza os dados importantes, mas a secretaria de educação, as escolas e area de financa não recebem as informações certas
+
+contra-medida:
+
+implantar um painel unico de status
+
+como saber se a contra-medida esta funcionando:
+
+painel atualizado em 100% por semana
+
+C1
+
+A) Pelo menos 90% das servidoras da secretaria da educação que são usuarias do sistema conseguem completar as tres tarefas mais frequente no maximo 2 minutos cada, sem apoio ao manual ouchamar por ajuda.
+
+de quem viria a informação: 
+
+servidoras da secretaria
+
+B)Os tres relatorios prioritarios são gerado e disponibilizados para download em maximo 15 segundos, com volume de dados correspondente ao mes de maior movimento no ano passado.
+
+de quem viria a informação:
+
+das servidoras e gestão
+
+C) O sistena apresenta disponibilidade pelo menos 99 % no horario durante 30 dias consecutivos de operação, no maximo 2 incidentes de severidade alta e taxa de erro não tratados de baixo riscoa 0,5%.
+
+
+de quem viria as indormações:
+
+Da area de Ti da prefeitura.
+
+D)Em pelo menos 90% dos pontos de acesso testados em escola em pontos de embarque rural, o sistema permitir login.
+
+de quem virira a informação:
+
+das equipes que ja atuam na zona rural(motoristas,monitors,diretores da escolas e tecnicos de campo).
+
+
+D1
+
+A) “Descobrimos que os endereços dos estudantes estão em fichas de papel; ninguém sabia disso.”
+classificação: Apareceu trabalho novo
+
+resposta:
+registrar formalmente a mudança de escopo,decidir se essa novo trabalho entra ou fica de fora do projeto.
+
+B)“As entrevistas estão rendendo menos do que esperávamos; achamos que uma reunião de duas horas resolveria cada escola, mas está levando duas reuniões.”
+classificação: estemativa errada
+
+resposta:
+atualizar a estimativa restante com a base na velocidade real observada.
+
+C)“A servidora que conhece as regras entrou em férias por 20 dias e não havia substituta.”
+Classificação:ausencia e planejamento errado
+
+resposta:
+verificar imediatamenre se a ausencia constava no calendario de recurso ou no registro de risco.
+
+F
+O caso é o contrato da SPTrans (Prefeitura de São Paulo) com o Consórcio Bilhete-SP (Tivit e PC Service) para desenvolvimento de software de reformulação e sistema anti-fraude do Bilhete Único, assinado em junho de 2014 no valor de R$ 85,4 milhões. O prazo original de entrega era maio de 2017, depois prorrogado até dezembro de 2019. 
+Já tinham sido pagos cerca de R$ 21 milhões quando, em fevereiro de 2020, a Prefeitura anunciou a desistência: o sistema entregue estava cheio de erros e sem utilidade prática. 
+O contrato foi paralisado/rescindido e a SPTrans passou a cobrar ressarcimento de aproximadamente R$ 30 milhões (valores pagos + multas).
+Até setembro de 2021 o dinheiro ainda não havia sido recuperado.
+
+Entre as causas recorrentes de fracasso que aparecem no caso estão: estimativas e prazos irreais (atrasos sucessivos de anos), requisitos/qualidade não atendidos (produto inutilizável), acompanhamento e controle deficientes da execução, e gestão de riscos fraca (forte dependência de um único fornecedor sem contingência eficaz).
+
+Fontes:
+https://g1.globo.com/sp/sao-paulo/noticia/2020/02/06/prefeitura-de-sp-desiste-de-sistema-anti-fraude-no-bilhete-unico-de-transporte-apos-pagar-r-21-milhoes.ghtml
+https://g1.globo.com/sp/sao-paulo/noticia/2021/09/06/um-ano-e-meio-depois-sptrans-ainda-nao-conseguiu-reaver-r-30-milhoes-do-consorcio-contratado-para-reformular-bilhete-unico.ghtml
+
+
+
+
