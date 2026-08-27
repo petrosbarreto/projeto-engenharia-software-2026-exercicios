@@ -1,0 +1,39 @@
+@startwbs
+* 1. Biblioteca do Campus
+** 1.1 Gerência do projeto
+*** 1.1.1 Plano do projeto [24h]
+*** 1.1.2 Monitoramento e controle [40h]
+*** 1.1.3 Encerramento e relatório final [8h]
+
+** 1.2 Requisitos aprovados
+*** 1.2.1 Entrevistas com as servidoras [16h]
+*** 1.2.2 Especificação dos requisitos [32h]
+*** 1.2.3 Validação dos requisitos [16h]
+
+** 1.3 Sistema da biblioteca
+*** 1.3.1 Cadastro e consulta do acervo [40h]
+*** 1.3.2 Cadastro dos usuários [24h]
+*** 1.3.3 Empréstimos e devoluções [48h]
+*** 1.3.4 Cálculo de multas [32h]
+*** 1.3.5 Relatórios de acervo e empréstimos [40h]
+*** 1.3.6 Backup automatizado [24h]
+
+** 1.4 Base de dados migrada
+*** 1.4.1 Preparação dos dados [32h]
+*** 1.4.2 Migração dos 12.000 títulos [56h]
+*** 1.4.3 Validação da migração [24h]
+
+** 1.5 Ambiente operacional preparado
+*** 1.5.1 Configuração do ambiente [24h]
+*** 1.5.2 Configuração de acessos e rede [16h]
+
+** 1.6 Treinamento concluído
+*** 1.6.1 Preparação do material [16h]
+*** 1.6.2 Treinamento das servidoras [24h]
+
+** 1.7 Implantação e aceite
+*** 1.7.1 Preparação da implantação [24h]
+*** 1.7.2 Implantação do sistema [24h]
+*** 1.7.3 Aceite da solução [16h]
+
+@endwbs
