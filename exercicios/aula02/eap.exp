@@ -1,0 +1,3 @@
+# Dicionário da EAP (C3 e C4)
+- Pacote mais arriscado: Migração de Dados (1.3.2) - Premissa de que o formato do banco legado é compatível; exclusão de dados com mais de 5 anos.
+- Verificação de dupla responsabilidade: Cada pacote possui um desenvolvedor responsável pela execução e um revisor diferente para a aprovação dos testes.
