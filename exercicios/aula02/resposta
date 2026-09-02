@@ -1,0 +1,38 @@
+# Atividade Aula 02 — Escopo, EAP e Controle de Mudanças
+
+## Etapa 1 — Classificação dos itens
+
+Classifiquei os itens usando a declaração de escopo da Rota Escolar:
+
+- **tela de registro de frequência** → produto (é o I4)
+- **treinamento das 24 monitoras** → projeto (é o I9)
+- **relatório da prestação de contas** → produto (é o I6)
+- **conferência da base migrada** → projeto (faz parte do 1.7.3)
+- **cálculo de elegibilidade por distância** → produto (é o I3)
+- **manutenção do sistema após a entrega** → nenhum dos dois, porque acontece depois que o projeto já encerrou
+- **compra de tablets** e **contratação de motoristas** → não consegui classificar, porque dependem de uma decisão que ainda não foi tomada.
+
+A decisão pendente é: a declaração de escopo assume que as monitoras já têm os aparelhos (tem isso escrito como premissa no dicionário do pacote 1.5.1), e a exclusão E1 só fala do pagamento de quem já é motorista — não diz quem compra tablet novo nem quem contrata motorista novo. Então falta decidir se isso é responsabilidade do projeto ou da secretaria.
+
+## Etapa 2 — EAP do 1.6 Módulo de relatórios
+
+Decompus o módulo pensando nos requisitos I6, I7 e na mudança SM-004:
+
+- 1.6.1 Relatório da prestação de contas trimestral (I6) — 24h
+- 1.6.2 Consulta de lotação por veículo e data (I7) — 20h
+- 1.6.3 Declaração de transporte (SM-004) — 32h
+- 1.6.4 Testar e homologar o módulo — 16h
+
+Total: 92h. Todos os pacotes ficam entre 8 e 80 horas, e a soma bate certinho com o módulo inteiro.
+
+## Etapa 3 — Dicionário da EAP
+
+Escrevi a entrada de dois pacotes (1.6.1 e 1.6.3), com os 8 campos do exemplo da seção 4.1, incluindo o campo Exclui em ambos — pra deixar claro que 1.6.1 não cobre a consulta de lotação nem a declaração, e que 1.6.3 não cobre a conferência dos dados dos responsáveis, que é responsabilidade da secretaria.
+
+## Etapa 4 — Análise da mudança da quilometragem
+
+O Tribunal de Contas pediu pra incluir a quilometragem por veículo no relatório trimestral. Acho que dá pra calcular isso usando a distância que já é cadastrada de cada rota, sem precisar de GPS — então o esforço fica baixo (uns 16h) e não deveria afetar o prazo.
+
+O risco que eu vejo é: se a distância cadastrada for só a de elegibilidade (casa-escola) e não a rota completa do veículo, o número pode não bater com o que o TC quer, e aí o relatório pode ser rejeitado.
+
+Minha recomendação é aprovar a mudança, mas confirmar antes que essa distância cadastrada serve como aproximação. E quem deveria decidir isso é o gerente do projeto, porque é uma mudança pequena que não deveria estourar prazo nem custo — só subiria pro patrocinador se passasse da reserva de contingência.

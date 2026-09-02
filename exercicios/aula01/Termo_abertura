@@ -1,0 +1,50 @@
+# termo da abertura
+
+Projeto:Rota escolar
+elaborado por:Nicolas Gabriel Santos Neves
+data:22/08/2026
+
+# identificação do projeto
+
+Campo
+
+nome do projeto   | Rota escolar
+Gerente de projeto | Petros barreto
+Patrocinador | Unifg
+Data de inicio | 22/10/2030
+data de finalização | 01/10/2032
+
+# Justificativa do projeto
+
+O transporte escolar é essencial para grande partes das familias, em destaque para familias do interior do estado. Com as dificuldades de locomoção seria ideal um sistema onde as familias teriam acesso ao transporte local, sendo assim tornando um processo manual em um processo digital. Facilitando assim, a confiabilidade de controle e transparência de dados, gerenciamento de rotas e registros de embarque da população.
+
+O projeto Rota escolar surge para suprir essas lacunas. Como dito anteriormente, o projeto visa a melhoria e a confiabilidade dos dados e seu gerenciamento de rotas.
+
+# Objetivo geral
+
+Desenvolver um sistema de gestão desses transportes, acompanhamento e otimização de rotas de transporte escolar.
+
+# Objetivos especificos 
+
+Cadastrar rotas, veículos, motoristas, estudantes e responsáveis;
+Acompanhar o andamento das rotas (por checkpoints ou geolocalização);
+Notificar responsáveis sobre embarque, desembarque e atrasos;
+
+# Escopo de Projeto
+
+Módulo de cadastro (rotas, veículos, motoristas, estudantes, responsáveis)
+Módulo de acompanhamento das rotas
+Módulo de notificações aos responsáveis
+Módulo de relatórios gerenciais
+
+
+# Quem é afetado por essa funcionalidade 
+
+parte interessada | parte interessada
+Instituição de ensino |	Contratante e principal interessada na gestão do transporte
+Empresa/setor de transporte escolar | 	Responsável pela operação das rotas
+Motoristas	 | Usuários operacionais do sistema
+Pais/responsáveis |	Acompanham o transporte dos estudantes
+Estudantes | 	Beneficiários diretos do serviço
+Equipe de desenvolvimento	| Responsável pela construção e manutenção do sistema 
+
