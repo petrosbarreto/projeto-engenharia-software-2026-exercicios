@@ -1,0 +1,33 @@
+@startwbs
+* 1. Biblioteca do Campus
+** 1.1 Gerência do projeto
+*** 1.1.1 Plano de projeto [24h]
+*** 1.1.2 Acompanhamento e controle [40h]
+*** 1.1.3 Encerramento e lições aprendidas [12h]
+** 1.2 Requisitos
+*** 1.2.1 Entrevistas com as servidoras [16h]
+*** 1.2.2 Especificação dos requisitos funcionais [24h]
+*** 1.2.3 Validação dos requisitos com a biblioteca [8h]
+** 1.3 Migração da base de dados
+*** 1.3.1 Extração dos dados do sistema antigo [20h]
+*** 1.3.2 Tratamento e padronização dos registros [40h]
+*** 1.3.3 Carga e validação na nova base [16h]
+** 1.4 Etiquetagem física dos exemplares
+*** 1.4.1 Impressão das etiquetas de código de barras [12h]
+*** 1.4.2 Colagem das etiquetas nos exemplares [64h]
+*** 1.4.3 Conferência de etiquetagem por amostragem [8h]
+** 1.5 Módulo de empréstimo e devolução
+*** 1.5.1 Tela de registro de empréstimo [40h]
+*** 1.5.2 Tela de devolução com cálculo de multa [32h]
+*** 1.5.3 Testes unitários e de integração [24h]
+** 1.6 Backup automatizado
+*** 1.6.1 Configuração da rotina de backup [16h]
+*** 1.6.2 Testes de restauração [12h]
+** 1.7 Treinamento das servidoras
+*** 1.7.1 Elaboração do material de treinamento [16h]
+*** 1.7.2 Sessões de treinamento com as 3 servidoras [12h]
+*** 1.7.3 Avaliação pós-treinamento [8h]
+** 1.8 Documentação e encerramento
+*** 1.8.1 Manual de operação do sistema [20h]
+*** 1.8.2 Termo de aceite e entrega final [8h]
+@endwbs
